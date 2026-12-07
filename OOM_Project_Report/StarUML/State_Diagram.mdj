@@ -1,0 +1,634 @@
+{
+  "_type": "Project",
+  "_id": "uCd77sZfSBqa9YZWyo5eWg==",
+  "name": "Coaching Train ETA",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "adp/DaSaTSa+A0DhdObmkQ==",
+      "name": "Coaching Train ETA system",
+      "_parent": {
+        "$ref": "uCd77sZfSBqa9YZWyo5eWg=="
+      },
+      "ownedElements": [
+        {
+          "_type": "UMLStateMachine",
+          "_id": "u++EO7NSTouOZjKLqJUXuw==",
+          "name": "Train status lifecycle",
+          "_parent": {
+            "$ref": "adp/DaSaTSa+A0DhdObmkQ=="
+          },
+          "regions": [
+            {
+              "_type": "UMLRegion",
+              "_id": "oqy8d+pVQseupHYH848qtg==",
+              "_parent": {
+                "$ref": "u++EO7NSTouOZjKLqJUXuw=="
+              },
+              "vertices": [
+                {
+                  "_type": "UMLPseudostate",
+                  "_id": "aHFYmwJnRPSP/hv3R2EMDg==",
+                  "kind": "initial",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "Xf9RvCCwRtSVxMPo9Xa7EQ==",
+                  "name": "SCHEDULED",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLPseudostate",
+                  "_id": "17c+bc8HRIqXtDlU6kb6Sw==",
+                  "kind": "choice",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "6G7C+M28SZedkYlKD1ttJg==",
+                  "name": "ON_TIME",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "25WHaiwETeW60yCdVq7ISA==",
+                  "name": "DELAYED",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "nQv+28nvQ8Gab1z6MWmFHQ==",
+                  "name": "HALTED",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "jxt1FD6jTbmjXBJtcybLQg==",
+                  "name": "DEAD_RECKONING",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLState",
+                  "_id": "ndjehBBPRSWziRZ+vseU8g==",
+                  "name": "COMPLETED",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLFinalState",
+                  "_id": "CcUQ2txETvym6j0gcUf1PA==",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                }
+              ],
+              "transitions": [
+                {
+                  "_type": "UMLTransition",
+                  "_id": "mCZF5ykjQheLASGbAgPjxA==",
+                  "source": {
+                    "$ref": "aHFYmwJnRPSP/hv3R2EMDg=="
+                  },
+                  "target": {
+                    "$ref": "Xf9RvCCwRtSVxMPo9Xa7EQ=="
+                  },
+                  "guard": "",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLTransition",
+                  "_id": "+iegudqmSFaj35GlohiP9Q==",
+                  "source": {
+                    "$ref": "Xf9RvCCwRtSVxMPo9Xa7EQ=="
+                  },
+                  "target": {
+                    "$ref": "17c+bc8HRIqXtDlU6kb6Sw=="
+                  },
+                  "guard": "",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  },
+                  "triggers": [
+                    {
+                      "_type": "UMLEvent",
+                      "_id": "mLVNFEyeSpquVP+wP4+ghA==",
+                      "name": "accepted fix",
+                      "_parent": {
+                        "$ref": "+iegudqmSFaj35GlohiP9Q=="
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLTransition",
+                  "_id": "8RWXRJccQVqoz1IZmFfehQ==",
+                  "source": {
+                    "$ref": "17c+bc8HRIqXtDlU6kb6Sw=="
+                  },
+                  "target": {
+                    "$ref": "6G7C+M28SZedkYlKD1ttJg=="
+                  },
+                  "guard": "otherwise, delay ≤ 5 min",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLTransition",
+                  "_id": "fx8t8+ERRqSHpfVeraQITQ==",
+                  "source": {
+                    "$ref": "17c+bc8HRIqXtDlU6kb6Sw=="
+                  },
+                  "target": {
+                    "$ref": "25WHaiwETeW60yCdVq7ISA=="
+                  },
+                  "guard": "otherwise, delay > 5 min",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLTransition",
+                  "_id": "LEZfMI7cTNCTwQ7mnB3Bog==",
+                  "source": {
+                    "$ref": "17c+bc8HRIqXtDlU6kb6Sw=="
+                  },
+                  "target": {
+                    "$ref": "nQv+28nvQ8Gab1z6MWmFHQ=="
+                  },
+                  "guard": "nonterminal, between stops, zero speed",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLTransition",
+                  "_id": "Q+GGLh/6Sm+1wNNhybw6pQ==",
+                  "source": {
+                    "$ref": "17c+bc8HRIqXtDlU6kb6Sw=="
+                  },
+                  "target": {
+                    "$ref": "ndjehBBPRSWziRZ+vseU8g=="
+                  },
+                  "guard": "final stop fix in geofence",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLTransition",
+                  "_id": "rFltL3qtSmWnB5vbtDOSVg==",
+                  "source": {
+                    "$ref": "ndjehBBPRSWziRZ+vseU8g=="
+                  },
+                  "target": {
+                    "$ref": "CcUQ2txETvym6j0gcUf1PA=="
+                  },
+                  "guard": "",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  }
+                },
+                {
+                  "_type": "UMLTransition",
+                  "_id": "kRMAXHlJSo6FEzDK5LgMiA==",
+                  "source": {
+                    "$ref": "Xf9RvCCwRtSVxMPo9Xa7EQ=="
+                  },
+                  "target": {
+                    "$ref": "jxt1FD6jTbmjXBJtcybLQg=="
+                  },
+                  "guard": "no first fix > 10 min after origin STD",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  },
+                  "triggers": [
+                    {
+                      "_type": "UMLEvent",
+                      "_id": "RM5Hx5BnRnKSkH8vnOVNUQ==",
+                      "name": "watchdog",
+                      "_parent": {
+                        "$ref": "kRMAXHlJSo6FEzDK5LgMiA=="
+                      }
+                    }
+                  ]
+                },
+                {
+                  "_type": "UMLTransition",
+                  "_id": "nQtpDzjhQiawlp9YIPMGcg==",
+                  "source": {
+                    "$ref": "jxt1FD6jTbmjXBJtcybLQg=="
+                  },
+                  "target": {
+                    "$ref": "17c+bc8HRIqXtDlU6kb6Sw=="
+                  },
+                  "guard": "",
+                  "_parent": {
+                    "$ref": "oqy8d+pVQseupHYH848qtg=="
+                  },
+                  "triggers": [
+                    {
+                      "_type": "UMLEvent",
+                      "_id": "ReaKhLdfTlGSOEseKNHL9Q==",
+                      "name": "accepted fresh fix",
+                      "_parent": {
+                        "$ref": "nQtpDzjhQiawlp9YIPMGcg=="
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "UMLStatechartDiagram",
+              "_id": "n32qlKBrTmCSsRONxZ6gQA==",
+              "ownedViews": [
+                {
+                  "_type": "UMLPseudostateView",
+                  "_id": "F+lLWK6BR4KIvifGdDjR+g==",
+                  "model": {
+                    "$ref": "aHFYmwJnRPSP/hv3R2EMDg=="
+                  },
+                  "left": 40,
+                  "top": 61,
+                  "width": 22,
+                  "height": 22,
+                  "fillColor": "#ffffff",
+                  "font": "Arial;14;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLStateView",
+                  "_id": "ndLE0n2RQb6CxfqkHfFgXw==",
+                  "model": {
+                    "$ref": "Xf9RvCCwRtSVxMPo9Xa7EQ=="
+                  },
+                  "left": 120,
+                  "top": 45,
+                  "width": 163,
+                  "height": 50,
+                  "fillColor": "#ffffff",
+                  "font": "Arial;14;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLPseudostateView",
+                  "_id": "S8/Snba2RP6skNNhFvitPg==",
+                  "model": {
+                    "$ref": "17c+bc8HRIqXtDlU6kb6Sw=="
+                  },
+                  "left": 404,
+                  "top": 303,
+                  "width": 25,
+                  "height": 25,
+                  "fillColor": "#ffffff",
+                  "font": "Arial;14;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLStateView",
+                  "_id": "u8wc3BX/T1uj8hLSwyjkjA==",
+                  "model": {
+                    "$ref": "6G7C+M28SZedkYlKD1ttJg=="
+                  },
+                  "left": 670,
+                  "top": 45,
+                  "width": 150,
+                  "height": 52,
+                  "fillColor": "#ffffff",
+                  "font": "Arial;14;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLStateView",
+                  "_id": "9MAAItu/RSGHMWqNR57zmw==",
+                  "model": {
+                    "$ref": "25WHaiwETeW60yCdVq7ISA=="
+                  },
+                  "left": 670,
+                  "top": 174,
+                  "width": 150,
+                  "height": 52,
+                  "fillColor": "#ffffff",
+                  "font": "Arial;14;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLStateView",
+                  "_id": "YKnnWo1cRASKZSq5G3DfPg==",
+                  "model": {
+                    "$ref": "nQv+28nvQ8Gab1z6MWmFHQ=="
+                  },
+                  "left": 670,
+                  "top": 310,
+                  "width": 150,
+                  "height": 52,
+                  "fillColor": "#ffffff",
+                  "font": "Arial;14;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLStateView",
+                  "_id": "dKVPyU5YRAegH8sspPoNsg==",
+                  "model": {
+                    "$ref": "jxt1FD6jTbmjXBJtcybLQg=="
+                  },
+                  "left": 93,
+                  "top": 536,
+                  "width": 201,
+                  "height": 58,
+                  "fillColor": "#ffffff",
+                  "font": "Arial;14;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLStateView",
+                  "_id": "g+mXe1mSRHu9lZtNkFx/Cg==",
+                  "model": {
+                    "$ref": "ndjehBBPRSWziRZ+vseU8g=="
+                  },
+                  "left": 670,
+                  "top": 482,
+                  "width": 150,
+                  "height": 55,
+                  "fillColor": "#ffffff",
+                  "font": "Arial;14;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLFinalStateView",
+                  "_id": "/YsyTrUmQsS5h+SqvZrDyQ==",
+                  "model": {
+                    "$ref": "CcUQ2txETvym6j0gcUf1PA=="
+                  },
+                  "left": 895,
+                  "top": 497,
+                  "width": 24,
+                  "height": 24,
+                  "fillColor": "#ffffff",
+                  "font": "Arial;14;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLTransitionView",
+                  "_id": "Feo7Qoy9Rm6SrHLsuA9E3g==",
+                  "model": {
+                    "$ref": "mCZF5ykjQheLASGbAgPjxA=="
+                  },
+                  "tail": {
+                    "$ref": "F+lLWK6BR4KIvifGdDjR+g=="
+                  },
+                  "head": {
+                    "$ref": "ndLE0n2RQb6CxfqkHfFgXw=="
+                  },
+                  "points": "51:72;201:70",
+                  "lineStyle": 1,
+                  "font": "Arial;13;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLTransitionView",
+                  "_id": "5i3dkaqHTc2B1Je16vDqIA==",
+                  "model": {
+                    "$ref": "+iegudqmSFaj35GlohiP9Q=="
+                  },
+                  "tail": {
+                    "$ref": "ndLE0n2RQb6CxfqkHfFgXw=="
+                  },
+                  "head": {
+                    "$ref": "S8/Snba2RP6skNNhFvitPg=="
+                  },
+                  "points": "201:70;416:315",
+                  "lineStyle": 1,
+                  "font": "Arial;13;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLTransitionView",
+                  "_id": "Rd3lB5+LTFKPIVglwsDt8Q==",
+                  "model": {
+                    "$ref": "8RWXRJccQVqoz1IZmFfehQ=="
+                  },
+                  "tail": {
+                    "$ref": "S8/Snba2RP6skNNhFvitPg=="
+                  },
+                  "head": {
+                    "$ref": "u8wc3BX/T1uj8hLSwyjkjA=="
+                  },
+                  "points": "416:315;550:71;745:71",
+                  "lineStyle": 1,
+                  "font": "Arial;13;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLTransitionView",
+                  "_id": "CI5htrQwRMmVRw4qYewjVA==",
+                  "model": {
+                    "$ref": "fx8t8+ERRqSHpfVeraQITQ=="
+                  },
+                  "tail": {
+                    "$ref": "S8/Snba2RP6skNNhFvitPg=="
+                  },
+                  "head": {
+                    "$ref": "9MAAItu/RSGHMWqNR57zmw=="
+                  },
+                  "points": "416:315;548:200;745:200",
+                  "lineStyle": 1,
+                  "font": "Arial;13;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLTransitionView",
+                  "_id": "dlwn4G0lQViNLnW76rPr+A==",
+                  "model": {
+                    "$ref": "LEZfMI7cTNCTwQ7mnB3Bog=="
+                  },
+                  "tail": {
+                    "$ref": "S8/Snba2RP6skNNhFvitPg=="
+                  },
+                  "head": {
+                    "$ref": "YKnnWo1cRASKZSq5G3DfPg=="
+                  },
+                  "points": "416:315;745:336",
+                  "lineStyle": 1,
+                  "font": "Arial;13;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLTransitionView",
+                  "_id": "xQOfwhetRJizWVA7Gcw5IQ==",
+                  "model": {
+                    "$ref": "Q+GGLh/6Sm+1wNNhybw6pQ=="
+                  },
+                  "tail": {
+                    "$ref": "S8/Snba2RP6skNNhFvitPg=="
+                  },
+                  "head": {
+                    "$ref": "g+mXe1mSRHu9lZtNkFx/Cg=="
+                  },
+                  "points": "416:315;555:509;745:509",
+                  "lineStyle": 1,
+                  "font": "Arial;13;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLTransitionView",
+                  "_id": "0KXsM19eTUGQ6vgcnP7l9Q==",
+                  "model": {
+                    "$ref": "rFltL3qtSmWnB5vbtDOSVg=="
+                  },
+                  "tail": {
+                    "$ref": "g+mXe1mSRHu9lZtNkFx/Cg=="
+                  },
+                  "head": {
+                    "$ref": "/YsyTrUmQsS5h+SqvZrDyQ=="
+                  },
+                  "points": "745:509;907:509",
+                  "lineStyle": 1,
+                  "font": "Arial;13;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLTransitionView",
+                  "_id": "XfpgQztyR2uOE2BLZF1zog==",
+                  "model": {
+                    "$ref": "kRMAXHlJSo6FEzDK5LgMiA=="
+                  },
+                  "tail": {
+                    "$ref": "ndLE0n2RQb6CxfqkHfFgXw=="
+                  },
+                  "head": {
+                    "$ref": "dKVPyU5YRAegH8sspPoNsg=="
+                  },
+                  "points": "201:70;61:151;61:563;193:565",
+                  "lineStyle": 1,
+                  "font": "Arial;13;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLTransitionView",
+                  "_id": "nd5BaFIsSH6t0GF71v1flQ==",
+                  "model": {
+                    "$ref": "nQtpDzjhQiawlp9YIPMGcg=="
+                  },
+                  "tail": {
+                    "$ref": "dKVPyU5YRAegH8sspPoNsg=="
+                  },
+                  "head": {
+                    "$ref": "S8/Snba2RP6skNNhFvitPg=="
+                  },
+                  "points": "193:565;416:315",
+                  "lineStyle": 1,
+                  "font": "Arial;13;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "pvPEBf9dRm2t/tvvsWZH/A==",
+                  "text": "Each accepted fix in ON_TIME, DELAYED or HALTED also re-evaluates the same choice.",
+                  "left": 328,
+                  "top": 608,
+                  "width": 650,
+                  "height": 25,
+                  "font": "Arial;14;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "RP0HHBwhQ6y4Vg2Loog57w==",
+                  "text": "Watchdog: any nonterminal status can enter or refresh DEAD_RECKONING when its fix is stale.",
+                  "left": 328,
+                  "top": 645,
+                  "width": 690,
+                  "height": 26,
+                  "font": "Arial;14;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                },
+                {
+                  "_type": "UMLTextView",
+                  "_id": "nQOGXcWGT7y7jyJK6KqmtA==",
+                  "text": "Rejected fixes leave the status and latest snapshot unchanged.",
+                  "left": 328,
+                  "top": 682,
+                  "width": 660,
+                  "height": 25,
+                  "font": "Arial;14;0",
+                  "_parent": {
+                    "$ref": "n32qlKBrTmCSsRONxZ6gQA=="
+                  }
+                }
+              ],
+              "name": "State_Diagram",
+              "_parent": {
+                "$ref": "u++EO7NSTouOZjKLqJUXuw=="
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

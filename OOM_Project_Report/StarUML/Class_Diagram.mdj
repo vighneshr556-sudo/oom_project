@@ -1,0 +1,1914 @@
+{
+  "_type": "Project",
+  "_id": "e8DskzAaQcihvfTChfDDNw==",
+  "name": "Coaching Train ETA",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "GzQ2tyCkSpC2qt0FTOnW9g==",
+      "name": "Coaching Train ETA system",
+      "_parent": {
+        "$ref": "e8DskzAaQcihvfTChfDDNw=="
+      },
+      "ownedElements": [
+        {
+          "_type": "UMLClassDiagram",
+          "_id": "s/aeeyA+RpWnqleU+oR7zA==",
+          "ownedViews": [
+            {
+              "_type": "UMLClassView",
+              "_id": "VFayxa2ATnqp63Ab6GnyDA==",
+              "model": {
+                "$ref": "tJjYwCi8QzG8YTdHcrSFsQ=="
+              },
+              "left": 24,
+              "top": 33,
+              "width": 218,
+              "height": 76,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "slqxsyVBRrGFfuwdMMsI9w==",
+              "model": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              },
+              "left": 332,
+              "top": 33,
+              "width": 373,
+              "height": 136,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "oxn9HtolRKWOqs4FxKypIA==",
+              "model": {
+                "$ref": "0P1yES8wQ2Sr5gBQdNvyFQ=="
+              },
+              "left": 794,
+              "top": 33,
+              "width": 250,
+              "height": 96,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "AQGxPMWlSKy/YSD+FTNkyw==",
+              "model": {
+                "$ref": "4gfFTdnjQDKE/x0se9nczA=="
+              },
+              "left": 24,
+              "top": 211,
+              "width": 218,
+              "height": 76,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLInterfaceView",
+              "_id": "GG+eF8ljSNC0ONVYbD64Kw==",
+              "model": {
+                "$ref": "uyqHFzCJQIqSOj2Yv/xHfw=="
+              },
+              "left": 24,
+              "top": 380,
+              "width": 325,
+              "height": 56,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": false,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLInterfaceView",
+              "_id": "LuThotK5TfyJyfxnQ3oDFw==",
+              "model": {
+                "$ref": "qo82yxV5TymN4pw1T+ualA=="
+              },
+              "left": 385,
+              "top": 282,
+              "width": 330,
+              "height": 56,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": false,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "no0P+y0+Q1etohR3Lzmfow==",
+              "model": {
+                "$ref": "mimOJ+d+TNS3y2uAea4Yhg=="
+              },
+              "left": 365,
+              "top": 414,
+              "width": 205,
+              "height": 36,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": true,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "4NFmpOFhQhaFBFarcviabw==",
+              "model": {
+                "$ref": "hEzTonv9Srexv+aEQmF2ZQ=="
+              },
+              "left": 585,
+              "top": 434,
+              "width": 205,
+              "height": 36,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": true,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "cozco4ItR3WzA1GEU8rAuw==",
+              "model": {
+                "$ref": "fGfd3OadQd655tMNJbAHcA=="
+              },
+              "left": 878,
+              "top": 274,
+              "width": 251,
+              "height": 136,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "MEVuxNPJSr22vueRd1yUZw==",
+              "model": {
+                "$ref": "1acmm0iYQgS+Aq/8kiKnEQ=="
+              },
+              "left": 786,
+              "top": 530,
+              "width": 141,
+              "height": 36,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": true,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "vYZ90H/2TGWY2RExA+8dxQ==",
+              "model": {
+                "$ref": "bnt35wH9RriclWDsS3r9HQ=="
+              },
+              "left": 944,
+              "top": 530,
+              "width": 125,
+              "height": 36,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": true,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "tVWFh+X5Q76oIteD7jshYg==",
+              "model": {
+                "$ref": "o4YeJK0UR9mq8YkmIDIkow=="
+              },
+              "left": 1084,
+              "top": 530,
+              "width": 143,
+              "height": 36,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": true,
+              "suppressOperations": true,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "jq6fd2sTR0Ors7WGzGx82Q==",
+              "model": {
+                "$ref": "kJbgpDN6RW+f6KIPC2My5A=="
+              },
+              "left": 804,
+              "top": 665,
+              "width": 222,
+              "height": 136,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "Bj3srxMqTgaoOmYoeJqo5A==",
+              "model": {
+                "$ref": "O1JzeV4aQ9+WCBdmCfHd/g=="
+              },
+              "left": 456,
+              "top": 665,
+              "width": 255,
+              "height": 116,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": false,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "nd1+gFNGS1Sqy+H+fAkLrA==",
+              "model": {
+                "$ref": "5Pmh/E4IScySJGkpYOZoUA=="
+              },
+              "left": 721,
+              "top": 904,
+              "width": 230,
+              "height": 96,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": true,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "kRJMIMtmRRWzlu+InXN1+g==",
+              "model": {
+                "$ref": "PUGGFt3IQNGymhrNadk1GA=="
+              },
+              "left": 24,
+              "top": 665,
+              "width": 235,
+              "height": 96,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": true,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "+9G0vtxpQzacocklf5kUMQ==",
+              "model": {
+                "$ref": "wERFB2AoQGq6qrfvm2A/+g=="
+              },
+              "left": 24,
+              "top": 904,
+              "width": 235,
+              "height": 116,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": true,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLClassView",
+              "_id": "vNMDEaa/QQKw5b5EOjqOuw==",
+              "model": {
+                "$ref": "xN5DF7NZSd+78D9dJeQs4Q=="
+              },
+              "left": 24,
+              "top": 526,
+              "width": 237,
+              "height": 56,
+              "fillColor": "#ffffff",
+              "font": "Arial;14;0",
+              "stereotypeDisplay": "label",
+              "suppressAttributes": false,
+              "suppressOperations": true,
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "GeUW0ETbS821/k5q8/TTCg==",
+              "model": {
+                "$ref": "5amjMVglSx6Zaz+et7CoiA=="
+              },
+              "tail": {
+                "$ref": "VFayxa2ATnqp63Ab6GnyDA=="
+              },
+              "head": {
+                "$ref": "slqxsyVBRrGFfuwdMMsI9w=="
+              },
+              "points": "133:71;518:101",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "bzW00F+NSImVlJHja9cN7Q==",
+              "model": {
+                "$ref": "tQQ9SdKZTOulyTNVFzQbhA=="
+              },
+              "tail": {
+                "$ref": "AQGxPMWlSKy/YSD+FTNkyw=="
+              },
+              "head": {
+                "$ref": "slqxsyVBRrGFfuwdMMsI9w=="
+              },
+              "points": "133:249;302:258;302:110;518:101",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "QM6AnUfdQhyNB6YiZF4d6g==",
+              "model": {
+                "$ref": "ry3g8MpDT9mvHJQVF+1Efg=="
+              },
+              "tail": {
+                "$ref": "slqxsyVBRrGFfuwdMMsI9w=="
+              },
+              "head": {
+                "$ref": "oxn9HtolRKWOqs4FxKypIA=="
+              },
+              "points": "518:101;919:81",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "EDIRgcNjQieKKtjmJw7T4g==",
+              "model": {
+                "$ref": "c+Mgf3T2RFabZWY7pbw5Zg=="
+              },
+              "tail": {
+                "$ref": "slqxsyVBRrGFfuwdMMsI9w=="
+              },
+              "head": {
+                "$ref": "LuThotK5TfyJyfxnQ3oDFw=="
+              },
+              "points": "518:101;550:310",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLInterfaceRealizationView",
+              "_id": "dvGGYHmQSvqmEs7ROASuxg==",
+              "model": {
+                "$ref": "+CHlipiBRl+QbRJP0WSy/Q=="
+              },
+              "tail": {
+                "$ref": "no0P+y0+Q1etohR3Lzmfow=="
+              },
+              "head": {
+                "$ref": "LuThotK5TfyJyfxnQ3oDFw=="
+              },
+              "points": "467:432;550:310",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLInterfaceRealizationView",
+              "_id": "yKjGV1CeTgyvjnDy9AUBeQ==",
+              "model": {
+                "$ref": "YniPUVmoT1W4rfmqtV969Q=="
+              },
+              "tail": {
+                "$ref": "4NFmpOFhQhaFBFarcviabw=="
+              },
+              "head": {
+                "$ref": "LuThotK5TfyJyfxnQ3oDFw=="
+              },
+              "points": "687:452;550:310",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLInterfaceRealizationView",
+              "_id": "KJpk+maKT3aJYSKtCWOq1Q==",
+              "model": {
+                "$ref": "OK1Y8GSRSICcmawjzm4tRQ=="
+              },
+              "tail": {
+                "$ref": "vNMDEaa/QQKw5b5EOjqOuw=="
+              },
+              "head": {
+                "$ref": "GG+eF8ljSNC0ONVYbD64Kw=="
+              },
+              "points": "142:554;186:408",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLInterfaceRealizationView",
+              "_id": "I1qlIiJVR+eGHd8w7D1sGA==",
+              "model": {
+                "$ref": "8uuyAH3fROWHEGi3v8hShw=="
+              },
+              "tail": {
+                "$ref": "VFayxa2ATnqp63Ab6GnyDA=="
+              },
+              "head": {
+                "$ref": "GG+eF8ljSNC0ONVYbD64Kw=="
+              },
+              "points": "24:75;9:75;9:434;186:408",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLDependencyView",
+              "_id": "T2TCmUCgT1+TTkBF/THHPA==",
+              "model": {
+                "$ref": "6dxqwtRgR7Cd3EeT6+UswQ=="
+              },
+              "tail": {
+                "$ref": "slqxsyVBRrGFfuwdMMsI9w=="
+              },
+              "head": {
+                "$ref": "cozco4ItR3WzA1GEU8rAuw=="
+              },
+              "points": "701:150;747:150;747:307;1003:342",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLGeneralizationView",
+              "_id": "udxscMbqR4uPxEdx+4BGsw==",
+              "model": {
+                "$ref": "UOgBOqoxTv+Trey9Tdixkg=="
+              },
+              "tail": {
+                "$ref": "MEVuxNPJSr22vueRd1yUZw=="
+              },
+              "head": {
+                "$ref": "cozco4ItR3WzA1GEU8rAuw=="
+              },
+              "points": "856:548;1003:342",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLGeneralizationView",
+              "_id": "UypDF82WS/m0nzA9wcbXGQ==",
+              "model": {
+                "$ref": "wKrNA954Qq61LsYx4VMhRg=="
+              },
+              "tail": {
+                "$ref": "vYZ90H/2TGWY2RExA+8dxQ=="
+              },
+              "head": {
+                "$ref": "cozco4ItR3WzA1GEU8rAuw=="
+              },
+              "points": "1006:548;1003:342",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLGeneralizationView",
+              "_id": "EnblL39FSUCVmLxrtZ3lHQ==",
+              "model": {
+                "$ref": "/2/PVVKZRXOcmHyJ/iYBhg=="
+              },
+              "tail": {
+                "$ref": "tVWFh+X5Q76oIteD7jshYg=="
+              },
+              "head": {
+                "$ref": "cozco4ItR3WzA1GEU8rAuw=="
+              },
+              "points": "1155:548;1003:342",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "s2LETyZFQt+8Dfz/SKKm5w==",
+              "model": {
+                "$ref": "W/RIUPHHRhi06Apv6Q+0vw=="
+              },
+              "tail": {
+                "$ref": "cozco4ItR3WzA1GEU8rAuw=="
+              },
+              "head": {
+                "$ref": "jq6fd2sTR0Ors7WGzGx82Q=="
+              },
+              "points": "1003:342;1001:477;764:477;764:698;915:733",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "1l+tXtQ6QoyaiCnWFqg2bQ==",
+              "model": {
+                "$ref": "aoBq1+ycTxKiVge+aYD89w=="
+              },
+              "tail": {
+                "$ref": "cozco4ItR3WzA1GEU8rAuw=="
+              },
+              "head": {
+                "$ref": "Bj3srxMqTgaoOmYoeJqo5A=="
+              },
+              "points": "1003:342;975:470;568:470;568:615;583:723",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "7PR9hfvaSeuxd9y1nuKEiQ==",
+              "model": {
+                "$ref": "kpyebWbUTVCndx6AZaxYYQ=="
+              },
+              "tail": {
+                "$ref": "Bj3srxMqTgaoOmYoeJqo5A=="
+              },
+              "head": {
+                "$ref": "nd1+gFNGS1Sqy+H+fAkLrA=="
+              },
+              "points": "600:742;600:946;836:952",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "Z02RcutuQWiNB6DBns5bjg==",
+              "model": {
+                "$ref": "WASwtw/LQFGhQh+OMtEnjg=="
+              },
+              "tail": {
+                "$ref": "Bj3srxMqTgaoOmYoeJqo5A=="
+              },
+              "head": {
+                "$ref": "nd1+gFNGS1Sqy+H+fAkLrA=="
+              },
+              "points": "583:723;680:895;836:952",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "Yr4czFwMS1yV/LsIG8uiYg==",
+              "model": {
+                "$ref": "s/yA7z8fSwK4cgqOPUg+3A=="
+              },
+              "tail": {
+                "$ref": "jq6fd2sTR0Ors7WGzGx82Q=="
+              },
+              "head": {
+                "$ref": "nd1+gFNGS1Sqy+H+fAkLrA=="
+              },
+              "points": "915:733;836:952",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLAssociationView",
+              "_id": "eXl7eM9XSnWjCnMDANLFDg==",
+              "model": {
+                "$ref": "GqhBHSwGSYCJDfCpT/dtcw=="
+              },
+              "tail": {
+                "$ref": "kRJMIMtmRRWzlu+InXN1+g=="
+              },
+              "head": {
+                "$ref": "+9G0vtxpQzacocklf5kUMQ=="
+              },
+              "points": "141:713;141:962",
+              "lineStyle": 1,
+              "font": "Arial;13;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            },
+            {
+              "_type": "UMLTextView",
+              "_id": "OrBUugM4S+WwMTtmMfwpEg==",
+              "text": "ForecastUpdate owns its forecast snapshot. Train routes share TrackSection instances.",
+              "left": 24,
+              "top": 1090,
+              "width": 1100,
+              "height": 22,
+              "font": "Arial;14;0",
+              "_parent": {
+                "$ref": "s/aeeyA+RpWnqleU+oR7zA=="
+              }
+            }
+          ],
+          "name": "Class_Diagram",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          }
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "tJjYwCi8QzG8YTdHcrSFsQ==",
+          "name": "DashboardUIController",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "G4wOV0oRT+KmiVLX+My80Q==",
+              "type": "String",
+              "visibility": "private",
+              "name": "displayedTrain",
+              "_parent": {
+                "$ref": "tJjYwCi8QzG8YTdHcrSFsQ=="
+              }
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "2q6QwJ6EQyim3v9iWXz9zg==",
+              "visibility": "public",
+              "isAbstract": false,
+              "name": "show",
+              "_parent": {
+                "$ref": "tJjYwCi8QzG8YTdHcrSFsQ=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "W1LTeIZpS/qKExN1in4T2w==",
+                  "type": "void",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "2q6QwJ6EQyim3v9iWXz9zg=="
+                  }
+                }
+              ]
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "UMLDependency",
+              "_id": "5amjMVglSx6Zaz+et7CoiA==",
+              "source": {
+                "$ref": "tJjYwCi8QzG8YTdHcrSFsQ=="
+              },
+              "target": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              },
+              "_parent": {
+                "$ref": "tJjYwCi8QzG8YTdHcrSFsQ=="
+              }
+            },
+            {
+              "_type": "UMLInterfaceRealization",
+              "_id": "8uuyAH3fROWHEGi3v8hShw==",
+              "source": {
+                "$ref": "tJjYwCi8QzG8YTdHcrSFsQ=="
+              },
+              "target": {
+                "$ref": "uyqHFzCJQIqSOj2Yv/xHfw=="
+              },
+              "_parent": {
+                "$ref": "tJjYwCi8QzG8YTdHcrSFsQ=="
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "ZVXHtRzcR4ui5UoxFRK8zQ==",
+          "name": "ForecastEngine",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "7q2UP2MbRVGIW/8V+tQ4HA==",
+              "type": "ETAStrategy",
+              "visibility": "private",
+              "name": "liveStrategy",
+              "_parent": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "ULdLn3lPRc265l7hTesCoQ==",
+              "type": "ETAStrategy",
+              "visibility": "private",
+              "name": "fallbackStrategy",
+              "_parent": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              }
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "uO6S2B2FSsS60yqxKntz1A==",
+              "visibility": "public",
+              "isAbstract": false,
+              "name": "acceptTelemetry",
+              "_parent": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "F2trLI3BQ3+ygAdAkDo4uw==",
+                  "type": "TelemetryPacket",
+                  "direction": "in",
+                  "name": "packet",
+                  "_parent": {
+                    "$ref": "uO6S2B2FSsS60yqxKntz1A=="
+                  }
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "v0TLeWFYRyWo6T6SwLpLug==",
+                  "type": "ForecastUpdate",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "uO6S2B2FSsS60yqxKntz1A=="
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "aa9MgLyBQBCz7wzgDnaZOw==",
+              "visibility": "public",
+              "isAbstract": false,
+              "name": "view",
+              "_parent": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "vrI15ctKR7+5OF3iPlIB0Q==",
+                  "type": "String",
+                  "direction": "in",
+                  "name": "trainNumber",
+                  "_parent": {
+                    "$ref": "aa9MgLyBQBCz7wzgDnaZOw=="
+                  }
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "ednjh5xKRz6BqcudIclH+w==",
+                  "type": "Optional<TrainView>",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "aa9MgLyBQBCz7wzgDnaZOw=="
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "7iOuiQ2KT4u8hG33MZIihQ==",
+              "visibility": "public",
+              "isAbstract": false,
+              "name": "checkTelemetryTimeouts",
+              "_parent": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "vPFZt9HARe2zTNo/8wHHDA==",
+                  "type": "LocalDateTime",
+                  "direction": "in",
+                  "name": "time",
+                  "_parent": {
+                    "$ref": "7iOuiQ2KT4u8hG33MZIihQ=="
+                  }
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "bfYnsZGKRi2npIb/d46zmw==",
+                  "type": "void",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "7iOuiQ2KT4u8hG33MZIihQ=="
+                  }
+                }
+              ]
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "UMLDependency",
+              "_id": "ry3g8MpDT9mvHJQVF+1Efg==",
+              "source": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              },
+              "target": {
+                "$ref": "0P1yES8wQ2Sr5gBQdNvyFQ=="
+              },
+              "_parent": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              }
+            },
+            {
+              "_type": "UMLDependency",
+              "_id": "c+Mgf3T2RFabZWY7pbw5Zg==",
+              "source": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              },
+              "target": {
+                "$ref": "qo82yxV5TymN4pw1T+ualA=="
+              },
+              "_parent": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              }
+            },
+            {
+              "_type": "UMLDependency",
+              "_id": "6dxqwtRgR7Cd3EeT6+UswQ==",
+              "source": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              },
+              "target": {
+                "$ref": "fGfd3OadQd655tMNJbAHcA=="
+              },
+              "_parent": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "0P1yES8wQ2Sr5gBQdNvyFQ==",
+          "name": "ForecastRepository",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "Rdu+JXuqStGfXicPWHS6yw==",
+              "type": "long",
+              "visibility": "private",
+              "name": "matchedPredictions",
+              "_parent": {
+                "$ref": "0P1yES8wQ2Sr5gBQdNvyFQ=="
+              }
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "HmIPVuhISHuzFL8TMydrDw==",
+              "visibility": "public",
+              "isAbstract": false,
+              "name": "accuracy",
+              "_parent": {
+                "$ref": "0P1yES8wQ2Sr5gBQdNvyFQ=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "0QMI5b3XTUyi8P/Oxuy0dw==",
+                  "type": "Accuracy",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "HmIPVuhISHuzFL8TMydrDw=="
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "BMvKA49VQKu+1hAdKPn/dw==",
+              "visibility": "public",
+              "isAbstract": false,
+              "name": "latest",
+              "_parent": {
+                "$ref": "0P1yES8wQ2Sr5gBQdNvyFQ=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "0O/y3kEmRY+C7HVR11trYw==",
+                  "type": "Optional<ForecastUpdate>",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "BMvKA49VQKu+1hAdKPn/dw=="
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "4gfFTdnjQDKE/x0se9nczA==",
+          "name": "TelemetrySimulator",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "GcbNBuT+SVmsuuPanctS6w==",
+              "type": "LocalDateTime",
+              "visibility": "private",
+              "name": "now",
+              "_parent": {
+                "$ref": "4gfFTdnjQDKE/x0se9nczA=="
+              }
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "QHOEbEkpRmO1ltUNxpGhjg==",
+              "visibility": "public",
+              "isAbstract": false,
+              "name": "advance",
+              "_parent": {
+                "$ref": "4gfFTdnjQDKE/x0se9nczA=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "gtERrzPZTOCCkSJMcNAkEg==",
+                  "type": "int",
+                  "direction": "in",
+                  "name": "minutes",
+                  "_parent": {
+                    "$ref": "QHOEbEkpRmO1ltUNxpGhjg=="
+                  }
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "XggzAXd3R3eCgDGSpYyl9g==",
+                  "type": "void",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "QHOEbEkpRmO1ltUNxpGhjg=="
+                  }
+                }
+              ]
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "UMLDependency",
+              "_id": "tQQ9SdKZTOulyTNVFzQbhA==",
+              "source": {
+                "$ref": "4gfFTdnjQDKE/x0se9nczA=="
+              },
+              "target": {
+                "$ref": "ZVXHtRzcR4ui5UoxFRK8zQ=="
+              },
+              "_parent": {
+                "$ref": "4gfFTdnjQDKE/x0se9nczA=="
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLInterface",
+          "_id": "uyqHFzCJQIqSOj2Yv/xHfw==",
+          "name": "DelayObserver",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "53BRS+7NRAyvY/s7vXcOMw==",
+              "visibility": "public",
+              "isAbstract": false,
+              "name": "onForecastUpdated",
+              "_parent": {
+                "$ref": "uyqHFzCJQIqSOj2Yv/xHfw=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "jQja1Q33QNaJa/R4t0YeHQ==",
+                  "type": "ForecastUpdate",
+                  "direction": "in",
+                  "name": "update",
+                  "_parent": {
+                    "$ref": "53BRS+7NRAyvY/s7vXcOMw=="
+                  }
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "pRcyv2iITESWIAAcV9mvPw==",
+                  "type": "void",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "53BRS+7NRAyvY/s7vXcOMw=="
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLInterface",
+          "_id": "qo82yxV5TymN4pw1T+ualA==",
+          "name": "ETAStrategy",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "6L39KxzxRxCQac5DWY6eBA==",
+              "visibility": "public",
+              "isAbstract": false,
+              "name": "calculateETA",
+              "_parent": {
+                "$ref": "qo82yxV5TymN4pw1T+ualA=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "PKH/n5WERjiWeqsgY15hHQ==",
+                  "type": "Train",
+                  "direction": "in",
+                  "name": "train",
+                  "_parent": {
+                    "$ref": "6L39KxzxRxCQac5DWY6eBA=="
+                  }
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "ogceBoTIRo2X+gnYGZNY5Q==",
+                  "type": "LocalDateTime",
+                  "direction": "in",
+                  "name": "time",
+                  "_parent": {
+                    "$ref": "6L39KxzxRxCQac5DWY6eBA=="
+                  }
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "FUUT1K4+TpKHyu3ik5yReQ==",
+                  "type": "List<ETAForecast>",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "6L39KxzxRxCQac5DWY6eBA=="
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "mimOJ+d+TNS3y2uAea4Yhg==",
+          "name": "PriorityRecoveryStrategy",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "ownedElements": [
+            {
+              "_type": "UMLInterfaceRealization",
+              "_id": "+CHlipiBRl+QbRJP0WSy/Q==",
+              "source": {
+                "$ref": "mimOJ+d+TNS3y2uAea4Yhg=="
+              },
+              "target": {
+                "$ref": "qo82yxV5TymN4pw1T+ualA=="
+              },
+              "_parent": {
+                "$ref": "mimOJ+d+TNS3y2uAea4Yhg=="
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "hEzTonv9Srexv+aEQmF2ZQ==",
+          "name": "DeadReckoningStrategy",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "ownedElements": [
+            {
+              "_type": "UMLInterfaceRealization",
+              "_id": "YniPUVmoT1W4rfmqtV969Q==",
+              "source": {
+                "$ref": "hEzTonv9Srexv+aEQmF2ZQ=="
+              },
+              "target": {
+                "$ref": "qo82yxV5TymN4pw1T+ualA=="
+              },
+              "_parent": {
+                "$ref": "hEzTonv9Srexv+aEQmF2ZQ=="
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "fGfd3OadQd655tMNJbAHcA==",
+          "isAbstract": true,
+          "name": "Train",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "dEYGPqWURquq2IAHfBP5Vw==",
+              "type": "String",
+              "visibility": "private",
+              "name": "trainNumber",
+              "_parent": {
+                "$ref": "fGfd3OadQd655tMNJbAHcA=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "UzntYenlTA+gYjbpVoL/Vw==",
+              "type": "TrainState",
+              "visibility": "private",
+              "name": "currentStatus",
+              "_parent": {
+                "$ref": "fGfd3OadQd655tMNJbAHcA=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "IfCCU0I2RfquEKwa6995bA==",
+              "type": "double",
+              "visibility": "private",
+              "name": "sectionProgress",
+              "_parent": {
+                "$ref": "fGfd3OadQd655tMNJbAHcA=="
+              }
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "FzI2GTeZTL+67F6CciMxMg==",
+              "visibility": "public",
+              "isAbstract": true,
+              "name": "getRecoveryFactor",
+              "_parent": {
+                "$ref": "fGfd3OadQd655tMNJbAHcA=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "7ik0ST2mQDK+WvGprDsKFQ==",
+                  "type": "double",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "FzI2GTeZTL+67F6CciMxMg=="
+                  }
+                }
+              ]
+            },
+            {
+              "_type": "UMLOperation",
+              "_id": "BFBbKRFoS6muSa7IqLtPWg==",
+              "visibility": "public",
+              "isAbstract": false,
+              "name": "position",
+              "_parent": {
+                "$ref": "fGfd3OadQd655tMNJbAHcA=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "PEZ39iUARkK1MYkEmoBO7Q==",
+                  "type": "Position",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "BFBbKRFoS6muSa7IqLtPWg=="
+                  }
+                }
+              ]
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "UMLAssociation",
+              "_id": "W/RIUPHHRhi06Apv6Q+0vw==",
+              "_parent": {
+                "$ref": "fGfd3OadQd655tMNJbAHcA=="
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "cAQIWosjTMOf3wKEOWOPNA==",
+                "reference": {
+                  "$ref": "fGfd3OadQd655tMNJbAHcA=="
+                },
+                "multiplicity": "1",
+                "name": "",
+                "_parent": {
+                  "$ref": "W/RIUPHHRhi06Apv6Q+0vw=="
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "T6zgLqE1SFqpPVyVlP/RQw==",
+                "reference": {
+                  "$ref": "kJbgpDN6RW+f6KIPC2My5A=="
+                },
+                "multiplicity": "2..*",
+                "name": "schedule",
+                "_parent": {
+                  "$ref": "W/RIUPHHRhi06Apv6Q+0vw=="
+                }
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "aoBq1+ycTxKiVge+aYD89w==",
+              "_parent": {
+                "$ref": "fGfd3OadQd655tMNJbAHcA=="
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "8L/YqRBEQCu716EOmyXaeQ==",
+                "reference": {
+                  "$ref": "fGfd3OadQd655tMNJbAHcA=="
+                },
+                "multiplicity": "0..*",
+                "name": "",
+                "_parent": {
+                  "$ref": "aoBq1+ycTxKiVge+aYD89w=="
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "S+yuJW1qQ0O10oJ+vq8WZQ==",
+                "reference": {
+                  "$ref": "O1JzeV4aQ9+WCBdmCfHd/g=="
+                },
+                "multiplicity": "1..*",
+                "name": "sections",
+                "_parent": {
+                  "$ref": "aoBq1+ycTxKiVge+aYD89w=="
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "1acmm0iYQgS+Aq/8kiKnEQ==",
+          "name": "SuperfastTrain",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "ownedElements": [
+            {
+              "_type": "UMLGeneralization",
+              "_id": "UOgBOqoxTv+Trey9Tdixkg==",
+              "source": {
+                "$ref": "1acmm0iYQgS+Aq/8kiKnEQ=="
+              },
+              "target": {
+                "$ref": "fGfd3OadQd655tMNJbAHcA=="
+              },
+              "_parent": {
+                "$ref": "1acmm0iYQgS+Aq/8kiKnEQ=="
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "bnt35wH9RriclWDsS3r9HQ==",
+          "name": "ExpressTrain",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "ownedElements": [
+            {
+              "_type": "UMLGeneralization",
+              "_id": "wKrNA954Qq61LsYx4VMhRg==",
+              "source": {
+                "$ref": "bnt35wH9RriclWDsS3r9HQ=="
+              },
+              "target": {
+                "$ref": "fGfd3OadQd655tMNJbAHcA=="
+              },
+              "_parent": {
+                "$ref": "bnt35wH9RriclWDsS3r9HQ=="
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "o4YeJK0UR9mq8YkmIDIkow==",
+          "name": "PassengerTrain",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "ownedElements": [
+            {
+              "_type": "UMLGeneralization",
+              "_id": "/2/PVVKZRXOcmHyJ/iYBhg==",
+              "source": {
+                "$ref": "o4YeJK0UR9mq8YkmIDIkow=="
+              },
+              "target": {
+                "$ref": "fGfd3OadQd655tMNJbAHcA=="
+              },
+              "_parent": {
+                "$ref": "o4YeJK0UR9mq8YkmIDIkow=="
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "kJbgpDN6RW+f6KIPC2My5A==",
+          "name": "ScheduleEntry",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "KFDvPftPQR6NyIJMzqqh7g==",
+              "type": "LocalDateTime",
+              "visibility": "private",
+              "name": "sta",
+              "_parent": {
+                "$ref": "kJbgpDN6RW+f6KIPC2My5A=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "kdGmGsz4R4S1Ji88t8Trdg==",
+              "type": "LocalDateTime",
+              "visibility": "private",
+              "name": "std",
+              "_parent": {
+                "$ref": "kJbgpDN6RW+f6KIPC2My5A=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "2xQXXCpCQOWzvfEyQX5MEg==",
+              "type": "LocalDateTime",
+              "visibility": "private",
+              "name": "actualArrival",
+              "_parent": {
+                "$ref": "kJbgpDN6RW+f6KIPC2My5A=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "aVMUfa/NRIqjO4VUvxai2w==",
+              "type": "int",
+              "visibility": "private",
+              "name": "minHaltMinutes",
+              "_parent": {
+                "$ref": "kJbgpDN6RW+f6KIPC2My5A=="
+              }
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "/Yr6L4HJS96csaoCbVRpfQ==",
+              "visibility": "public",
+              "isAbstract": false,
+              "name": "recordArrival",
+              "_parent": {
+                "$ref": "kJbgpDN6RW+f6KIPC2My5A=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "qAZDdNwSSRq6A/J6XugO6w==",
+                  "type": "LocalDateTime",
+                  "direction": "in",
+                  "name": "arrival",
+                  "_parent": {
+                    "$ref": "/Yr6L4HJS96csaoCbVRpfQ=="
+                  }
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "EkcTgV5iQeuyibgIcAcNMQ==",
+                  "type": "void",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "/Yr6L4HJS96csaoCbVRpfQ=="
+                  }
+                }
+              ]
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "UMLAssociation",
+              "_id": "s/yA7z8fSwK4cgqOPUg+3A==",
+              "_parent": {
+                "$ref": "kJbgpDN6RW+f6KIPC2My5A=="
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "YcE+xZr4SseRgqFQr7Dkvw==",
+                "reference": {
+                  "$ref": "kJbgpDN6RW+f6KIPC2My5A=="
+                },
+                "multiplicity": "0..*",
+                "name": "",
+                "_parent": {
+                  "$ref": "s/yA7z8fSwK4cgqOPUg+3A=="
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "k+/+svHMT+W3C2lnaCBuyw==",
+                "reference": {
+                  "$ref": "5Pmh/E4IScySJGkpYOZoUA=="
+                },
+                "multiplicity": "1",
+                "name": "station",
+                "_parent": {
+                  "$ref": "s/yA7z8fSwK4cgqOPUg+3A=="
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "O1JzeV4aQ9+WCBdmCfHd/g==",
+          "name": "TrackSection",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "Oon+mmFLRumdBfgSZQuv0A==",
+              "type": "double",
+              "visibility": "private",
+              "name": "distanceKm",
+              "_parent": {
+                "$ref": "O1JzeV4aQ9+WCBdmCfHd/g=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "p194Z+z4TAiQ5WvJg2O7lw==",
+              "type": "double",
+              "visibility": "private",
+              "name": "historicalAverageSpeed",
+              "_parent": {
+                "$ref": "O1JzeV4aQ9+WCBdmCfHd/g=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "ylJYXGhiQ3i60ZdDQz/+nA==",
+              "type": "Conditions",
+              "visibility": "private",
+              "name": "conditions",
+              "_parent": {
+                "$ref": "O1JzeV4aQ9+WCBdmCfHd/g=="
+              }
+            }
+          ],
+          "operations": [
+            {
+              "_type": "UMLOperation",
+              "_id": "UY41tupcQmShKZuNDRKXxg==",
+              "visibility": "public",
+              "isAbstract": false,
+              "name": "speedLimit",
+              "_parent": {
+                "$ref": "O1JzeV4aQ9+WCBdmCfHd/g=="
+              },
+              "parameters": [
+                {
+                  "_type": "UMLParameter",
+                  "_id": "dm9xGRLCSEeTVXXADsbLWw==",
+                  "type": "Conditions",
+                  "direction": "in",
+                  "name": "snapshot",
+                  "_parent": {
+                    "$ref": "UY41tupcQmShKZuNDRKXxg=="
+                  }
+                },
+                {
+                  "_type": "UMLParameter",
+                  "_id": "4oNmKdsRQxSJEGZAbMfWTA==",
+                  "type": "double",
+                  "direction": "return",
+                  "name": "",
+                  "_parent": {
+                    "$ref": "UY41tupcQmShKZuNDRKXxg=="
+                  }
+                }
+              ]
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "UMLAssociation",
+              "_id": "kpyebWbUTVCndx6AZaxYYQ==",
+              "_parent": {
+                "$ref": "O1JzeV4aQ9+WCBdmCfHd/g=="
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "VBZY7oI3RVuhoLi+jAZM2A==",
+                "reference": {
+                  "$ref": "O1JzeV4aQ9+WCBdmCfHd/g=="
+                },
+                "multiplicity": "0..*",
+                "name": "",
+                "_parent": {
+                  "$ref": "kpyebWbUTVCndx6AZaxYYQ=="
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "v8C+7tVJQaKs4CaRoPk1Lg==",
+                "reference": {
+                  "$ref": "5Pmh/E4IScySJGkpYOZoUA=="
+                },
+                "multiplicity": "1",
+                "name": "destination",
+                "_parent": {
+                  "$ref": "kpyebWbUTVCndx6AZaxYYQ=="
+                }
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "WASwtw/LQFGhQh+OMtEnjg==",
+              "_parent": {
+                "$ref": "O1JzeV4aQ9+WCBdmCfHd/g=="
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "unLlgbKmTJimGjJNuTEJ8Q==",
+                "reference": {
+                  "$ref": "O1JzeV4aQ9+WCBdmCfHd/g=="
+                },
+                "multiplicity": "0..*",
+                "name": "",
+                "_parent": {
+                  "$ref": "WASwtw/LQFGhQh+OMtEnjg=="
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "A85zrMfPTbyP7wF3/HA0zw==",
+                "reference": {
+                  "$ref": "5Pmh/E4IScySJGkpYOZoUA=="
+                },
+                "multiplicity": "1",
+                "name": "source",
+                "_parent": {
+                  "$ref": "WASwtw/LQFGhQh+OMtEnjg=="
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "5Pmh/E4IScySJGkpYOZoUA==",
+          "name": "Station",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "bPcRIVIMS7mmAi+yM3kr3w==",
+              "type": "String",
+              "visibility": "private",
+              "name": "stationCode",
+              "_parent": {
+                "$ref": "5Pmh/E4IScySJGkpYOZoUA=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "cR2765m9RfOWSeLa2QrWaA==",
+              "type": "double",
+              "visibility": "private",
+              "name": "latitude",
+              "_parent": {
+                "$ref": "5Pmh/E4IScySJGkpYOZoUA=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "2xOv2a78Ts2as31FOgM3rg==",
+              "type": "double",
+              "visibility": "private",
+              "name": "longitude",
+              "_parent": {
+                "$ref": "5Pmh/E4IScySJGkpYOZoUA=="
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "PUGGFt3IQNGymhrNadk1GA==",
+          "name": "ForecastUpdate",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "8RECB5rLRw2M1NYlsO6Xyw==",
+              "type": "String",
+              "visibility": "private",
+              "name": "trainNumber",
+              "_parent": {
+                "$ref": "PUGGFt3IQNGymhrNadk1GA=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "j1iPhZKKTjiUZGfR0NT/kQ==",
+              "type": "TrainState",
+              "visibility": "private",
+              "name": "state",
+              "_parent": {
+                "$ref": "PUGGFt3IQNGymhrNadk1GA=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "19KvnIcfROij7NlZ5epy0w==",
+              "type": "LocalDateTime",
+              "visibility": "private",
+              "name": "generatedAt",
+              "_parent": {
+                "$ref": "PUGGFt3IQNGymhrNadk1GA=="
+              }
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "UMLAssociation",
+              "_id": "GqhBHSwGSYCJDfCpT/dtcw==",
+              "_parent": {
+                "$ref": "PUGGFt3IQNGymhrNadk1GA=="
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "DAQoasarQTeYeUYqU1RAnA==",
+                "reference": {
+                  "$ref": "PUGGFt3IQNGymhrNadk1GA=="
+                },
+                "multiplicity": "1",
+                "name": "",
+                "_parent": {
+                  "$ref": "GqhBHSwGSYCJDfCpT/dtcw=="
+                },
+                "aggregation": "composite"
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "f6fw03wZQfK1u939PbZA2w==",
+                "reference": {
+                  "$ref": "wERFB2AoQGq6qrfvm2A/+g=="
+                },
+                "multiplicity": "0..*",
+                "name": "forecasts",
+                "_parent": {
+                  "$ref": "GqhBHSwGSYCJDfCpT/dtcw=="
+                }
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "wERFB2AoQGq6qrfvm2A/+g==",
+          "name": "ETAForecast",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "pzvlslIJQrCnnV09V2cB0g==",
+              "type": "String",
+              "visibility": "private",
+              "name": "stationCode",
+              "_parent": {
+                "$ref": "wERFB2AoQGq6qrfvm2A/+g=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "O/PSLIw/RmGUwNAfNZ4yWQ==",
+              "type": "LocalDateTime",
+              "visibility": "private",
+              "name": "sta",
+              "_parent": {
+                "$ref": "wERFB2AoQGq6qrfvm2A/+g=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "sXjioKWnRq+aTbFohae+Lg==",
+              "type": "LocalDateTime",
+              "visibility": "private",
+              "name": "predictedEta",
+              "_parent": {
+                "$ref": "wERFB2AoQGq6qrfvm2A/+g=="
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "GyyGfQdvQNG2zxnnODRUUA==",
+              "type": "double",
+              "visibility": "private",
+              "name": "delayMinutes",
+              "_parent": {
+                "$ref": "wERFB2AoQGq6qrfvm2A/+g=="
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLClass",
+          "_id": "xN5DF7NZSd+78D9dJeQs4Q==",
+          "name": "AlertNotificationManager",
+          "_parent": {
+            "$ref": "GzQ2tyCkSpC2qt0FTOnW9g=="
+          },
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "8yerD4IeSvy61QElYe/XUQ==",
+              "type": "double",
+              "visibility": "private",
+              "name": "thresholdMinutes",
+              "_parent": {
+                "$ref": "xN5DF7NZSd+78D9dJeQs4Q=="
+              }
+            }
+          ],
+          "ownedElements": [
+            {
+              "_type": "UMLInterfaceRealization",
+              "_id": "OK1Y8GSRSICcmawjzm4tRQ==",
+              "source": {
+                "$ref": "xN5DF7NZSd+78D9dJeQs4Q=="
+              },
+              "target": {
+                "$ref": "uyqHFzCJQIqSOj2Yv/xHfw=="
+              },
+              "_parent": {
+                "$ref": "xN5DF7NZSd+78D9dJeQs4Q=="
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
